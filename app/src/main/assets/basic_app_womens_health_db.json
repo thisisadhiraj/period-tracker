@@ -1,0 +1,656 @@
+[
+  {
+    "id": "preg_plan_001",
+    "category": "How_To_Get_Pregnant",
+    "goal": [
+      "get_pregnant"
+    ],
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "sex_frequency": [
+      "all"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "title_en": "Pinpointing Your 6-Day Fertile Window",
+    "summary_en": "Pregnancy is only possible during the 5 days leading up to ovulation and the day of ovulation itself, because sperm survive up to 5 days while an egg survives 12 to 24 hours.",
+    "do_list_en": [
+      "Track cycle length for 2–3 months; ovulation typically occurs about 14 days before your next expected period.",
+      "Watch for clear, stretchy, raw-egg-white cervical mucus, which signals peak fertility.",
+      "Have unprotected sex every 1 to 2 days during the 6-day fertile window."
+    ],
+    "avoid_list_en": [
+      "Do not wait until after ovulation day to try, as the egg dissolves within 24 hours.",
+      "Avoid oil-based lubricants or saliva, which can slow sperm movement; use fertility-friendly lubricants if needed."
+    ],
+    "title_ne": "गर्भधारणका लागि सबैभन्दा उर्वर ६ दिन (Fertile Window) पहिचान गर्ने तरिका",
+    "summary_ne": "अण्डा निष्कासन (Ovulation) हुनुभन्दा ५ दिन अगाडि र अण्डा निष्कासन भएको दिन गरी जम्मा ६ दिन मात्र गर्भ रहने सम्भावना हुन्छ।",
+    "do_list_ne": [
+      "अर्को महिनावारी सुरु हुनुभन्दा करिब १४ दिन अगाडि अण्डा निष्कासन हुने भएकाले पात्रोमा मिति टिप्नुहोस्।",
+      "योनीबाट काँचो अण्डाको सेतो भाग जस्तो तन्किने सफा पानी बगेको समयमा सम्पर्क राख्नुहोस्।",
+      "उर्वर ६ दिनको अवधिमा हरेक १ देखि २ दिनको फरकमा शारीरिक सम्पर्क राख्नुहोस्।"
+    ],
+    "avoid_list_ne": [
+      "अण्डा निष्कासन भइसकेको २४ घण्टापछि अण्डा नष्ट हुने भएकाले त्यसपछि मात्र प्रयास नगर्नुहोस्।",
+      "शुक्रकीटको गति घटाउने खालका साधारण तेल वा थुकलाई लुब्रिकेन्टको रूपमा प्रयोग नगर्नुहोस्।"
+    ],
+    "citation": "ACOG (American College of Obstetricians and Gynecologists) - Fertility Awareness & Conception"
+  },
+  {
+    "id": "preg_plan_002",
+    "category": "How_To_Get_Pregnant",
+    "goal": [
+      "get_pregnant"
+    ],
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "sex_frequency": [
+      "infrequent",
+      "regular",
+      "frequent"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "title_en": "How Often to Have Sex When Trying to Conceive",
+    "summary_en": "Having sex every 1 to 2 days throughout the fertile window gives the highest pregnancy rates without needing to time intercourse to the exact hour.",
+    "do_list_en": [
+      "If you have infrequent sex, focus on having intercourse at least 2–3 times during the purple fertile days on your calendar.",
+      "If you have regular sex (2–3 times a week), you naturally cover your fertile window without extra stress.",
+      "Lie down comfortably for 10–15 minutes after sex if desired, though sperm reach the cervix within seconds."
+    ],
+    "avoid_list_en": [
+      "Avoid saving up sperm for weeks before ovulation, as prolonged abstinence can reduce sperm quality.",
+      "Avoid douching or washing inside the vagina after sex, as it alters natural pH and washes away sperm."
+    ],
+    "title_ne": "गर्भधारण गर्न कति-कति समयमा शारीरिक सम्पर्क राख्ने?",
+    "summary_ne": "उर्वर दिनहरूमा हरेक १ देखि २ दिनको फरकमा शारीरिक सम्पर्क राख्नाले गर्भ रहने सम्भावना सबैभन्दा उच्च हुन्छ।",
+    "do_list_ne": [
+      "कम सम्पर्क हुने जोडीले पात्रोमा देखाइएको बैजनी (उर्वर) दिनहरूमा कम्तीमा २–३ पटक सम्पर्क राख्नुहोस्।",
+      "हप्तामा २–३ पटक नियमित सम्पर्क राख्ने जोडीको उर्वर समय स्वतः समेटिन्छ।",
+      "सम्पर्कपछि १०–१५ मिनेट आरामले पल्टिनुहोस्।"
+    ],
+    "avoid_list_ne": [
+      "अण्डा निष्कासन कुर्दै हप्तौं सम्पर्क नरोक्नुहोस्, यसले शुक्रकीटको गुणस्तर घटाउन सक्छ।",
+      "सम्पर्क लगत्तै योनीभित्र साबुन वा पानीले पखाल्ने (Douching) नगर्नुहोस्।"
+    ],
+    "citation": "Mayo Clinic - Getting Pregnant: Timing Intercourse & Sperm Health"
+  },
+  {
+    "id": "preg_plan_003",
+    "category": "How_To_Get_Pregnant",
+    "goal": [
+      "get_pregnant"
+    ],
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "sex_frequency": [
+      "all"
+    ],
+    "conditions": [
+      "all",
+      "anemia"
+    ],
+    "title_en": "Preconception Preparation: Folic Acid & Health Check",
+    "summary_en": "Starting daily folic acid at least 1 to 3 months before pregnancy reduces serious brain and spine birth defects (neural tube defects) by up to 70%.",
+    "do_list_en": [
+      "Take 400 mcg (0.4 mg) of folic acid daily before conceiving.",
+      "Eat iron-rich Nepali foods like leafy greens (saag), lentils (dal), beans, and eggs.",
+      "Schedule a preconception checkup to screen for anemia, thyroid levels, blood pressure, and rubella immunity."
+    ],
+    "avoid_list_en": [
+      "Stop alcohol, smoking, tobacco/gutkha, and unprescribed herbal or pain medications before trying to conceive.",
+      "Limit caffeine to under 200 mg per day (about 1–2 small cups of tea or coffee)."
+    ],
+    "title_ne": "गर्भधारण पूर्वको तयारी: फोलिक एसिड र स्वास्थ्य जाँच",
+    "summary_ne": "गर्भ रहनुभन्दा १ देखि ३ महिना अगाडिदेखि दैनिक फोलिक एसिड खानाले शिशुको मस्तिष्क र मेरुदण्डको जन्मजात समस्या ७०% सम्म कम हुन्छ।",
+    "do_list_ne": [
+      "गर्भधारणको योजना बनाउनासाथ दैनिक ४०० माइक्रोग्राम (0.4 mg) फोलिक एसिड चक्की खान सुरु गर्नुहोस्।",
+      "हरियो सागसब्जी, दाल, गेडागुडी र अण्डा जस्ता पोषिला खाना खानुहोस्।",
+      "रक्तअल्पता (Anemia), थाइराइड र रक्तचाप जाँच गराउनुहोस्।"
+    ],
+    "avoid_list_ne": [
+      "गर्भधारणको प्रयास गर्नुअघि मदिरा, चुरोट, सुर्ती र चिकित्सकको सल्लाह बिनाको औषधि पूर्ण रूपमा त्याग्नुहोस्।",
+      "दिनमा १–२ कपभन्दा बढी चिया वा कफी नपिउनुहोस्।"
+    ],
+    "citation": "WHO Preconception Care Guidelines & Nepal Ministry of Health (MoHP)"
+  },
+  {
+    "id": "preg_plan_004",
+    "category": "How_To_Get_Pregnant",
+    "goal": [
+      "get_pregnant"
+    ],
+    "age_groups": [
+      "35_plus"
+    ],
+    "sex_frequency": [
+      "all"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "title_en": "Trying to Conceive at Age 35 and Older",
+    "summary_en": "Fertility naturally declines after age 35 because egg quantity and quality decrease, so earlier medical guidance is recommended if pregnancy does not occur quickly.",
+    "do_list_en": [
+      "Consult a gynecologist if you have been trying for 6 months without conceiving (instead of waiting 12 months).",
+      "Use ovulation predictor strips alongside calendar tracking to confirm ovulation.",
+      "Maintain a healthy weight and check blood sugar and blood pressure before pregnancy."
+    ],
+    "avoid_list_en": [
+      "Do not delay seeking medical evaluation past 6 months of regular unprotected intercourse.",
+      "Avoid smoking or secondhand smoke, which accelerates egg loss."
+    ],
+    "title_ne": "३५ वर्ष वा सोभन्दा माथिको उमेरमा गर्भधारणको योजना",
+    "summary_ne": "३५ वर्षपछि अण्डाको संख्या र गुणस्तर स्वाभाविक रूपमा घट्ने भएकाले ६ महिनासम्म प्रयास गर्दा गर्भ नरहे चिकित्सकको सल्लाह लिनुपर्छ।",
+    "do_list_ne": [
+      "नियमित प्रयास गरेको ६ महिनासम्म गर्भ नरहेमा तुरुन्त स्त्रीरोग विशेषज्ञसँग जाँच गराउनुहोस्।",
+      "पात्रोसँगै पिसाबबाट अण्डा जाँच्ने स्ट्रिप (Ovulation Kit) प्रयोग गर्नुहोस्।",
+      "गर्भ रहनुअघि मधुमेह र रक्तचापको जाँच गराउनुहोस्।"
+    ],
+    "avoid_list_ne": [
+      "३५ वर्ष नाघेपछि गर्भ रहन ढिलाइ भएमा १ वर्षसम्म पर्खेर नबस्नुहोस्।",
+      "धुम्रपान वा धुवाँको सम्पर्कबाट टाढा रहनुहोस्।"
+    ],
+    "citation": "ACOG - Having a Baby After Age 35"
+  },
+  {
+    "id": "avoid_preg_001",
+    "category": "How_To_Avoid_Pregnancy",
+    "goal": [
+      "avoid_pregnancy"
+    ],
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "sex_frequency": [
+      "all"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "title_en": "When to Avoid Unprotected Sex (Calendar & Safe Days Rules)",
+    "summary_en": "If avoiding pregnancy without hormones or devices, you must abstain or use condoms during the fertile window (typically Cycle Days 8 to 19 in a 26–32 day cycle).",
+    "do_list_en": [
+      "Treat all Purple (Fertile/Ovulation) days and 2 buffer days before and after as high-risk days requiring a condom.",
+      "Recognize that Green (post-ovulation luteal) days after ovulation is confirmed are the lowest-risk days of the month.",
+      "Keep male or female condoms easily accessible so you are never caught unprepared."
+    ],
+    "avoid_list_en": [
+      "Do not rely on calendar safe days if your cycles are irregular (shorter than 26 days or longer than 32 days).",
+      "Do not assume you cannot get pregnant during the last days of your period if you have short cycles (21–24 days), as sperm can survive until early ovulation."
+    ],
+    "title_ne": "गर्भ रोक्न कहिले असुरक्षित सम्पर्क नराख्ने? (सुरक्षित र असुरक्षित दिन)",
+    "summary_ne": "परिवार नियोजनका साधन प्रयोग नगरी गर्भ रोक्न चाहनुहुन्छ भने उर्वर दिनहरूमा (सामान्यतया महिनावारीको ८ औं देखि १९ औं दिनसम्म) अनिवार्य कण्डम प्रयोग गर्नुपर्छ।",
+    "do_list_ne": [
+      "पात्रोमा देखाइएको बैजनी (उर्वर) दिनहरू र त्यसको २ दिन अघि-पछि अनिवार्य कण्डम प्रयोग गर्नुहोस्।",
+      "अण्डा निष्कासन भइसकेपछिका हरिया दिनहरू (महिनावारी सुरु हुनुभन्दा ७–१० दिन अघिसम्म) तुलनात्मक रूपमा कम जोखिमपूर्ण हुन्छन्।",
+      "सधैं साथमा कण्डम राख्नुहोस्।"
+    ],
+    "avoid_list_ne": [
+      "यदि तपाईंको महिनावारी अनियमित छ (२६ दिनभन्दा छिटो वा ३२ दिनभन्दा ढिलो) भने पात्रोको भर मात्र नपर्नुहोस्।",
+      "छोटो चक्र (२१–२४ दिन) हुने महिलाले महिनावारीको अन्तिम दिनमा पनि असुरक्षित सम्पर्क नराख्नुहोस्।"
+    ],
+    "citation": "WHO - Standard Days Method & Fertility Awareness Guidelines"
+  },
+  {
+    "id": "avoid_preg_002",
+    "category": "How_To_Avoid_Pregnancy",
+    "goal": [
+      "avoid_pregnancy"
+    ],
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "sex_frequency": [
+      "all"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "title_en": "Why Withdrawal (Pull-Out Method) Frequently Fails",
+    "summary_en": "Pulling out before ejaculation has a high failure rate (about 20% per year in typical use) because pre-ejaculate fluid can contain active sperm and timing can slip.",
+    "do_list_en": [
+      "Pair withdrawal with a male condom or an ongoing contraceptive method for reliable protection.",
+      "If withdrawal fails or ejaculation happens near the vaginal opening on a fertile day, consider emergency contraception immediately."
+    ],
+    "avoid_list_en": [
+      "Do not rely on withdrawal alone during Purple high-fertility days.",
+      "Avoid having a second round of intercourse without urinating and washing first, as sperm remain in the urethra."
+    ],
+    "title_ne": "वीर्य बाहिर फाल्ने (Withdrawal) तरिका किन असफल हुन सक्छ?",
+    "summary_ne": "वीर्य स्खलन हुनुअघि बाहिर निकाल्ने तरिकामा वार्षिक करिब २०% सम्म गर्भ रहने जोखिम हुन्छ, किनकि स्खलन अघिको तरल पदार्थमा पनि शुक्रकीट हुन सक्छ।",
+    "do_list_ne": [
+      "भरपर्दो सुरक्षाका लागि कण्डम वा अन्य परिवार नियोजनका साधन प्रयोग गर्नुहोस्।",
+      "उर्वर दिनमा वीर्य योनीको नजिकै खसेमा तुरुन्त आपतकालीन गर्भनिरोधक चक्कीबारे सोच्नुहोस्।"
+    ],
+    "avoid_list_ne": [
+      "उर्वर (बैजनी) दिनहरूमा बाहिर वीर्य फाल्ने तरिकाको मात्र भर नपर्नुहोस्।",
+      "पिसाब नफेरी र सफा नगरी तुरुन्त दोस्रो पटक असुरक्षित सम्पर्क नराख्नुहोस्।"
+    ],
+    "citation": "Mayo Clinic - Withdrawal Method (Coitus Interruptus) Effectiveness"
+  },
+  {
+    "id": "contra_freq_001",
+    "category": "Contraception_By_Frequency",
+    "goal": [
+      "avoid_pregnancy"
+    ],
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "sex_frequency": [
+      "infrequent"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "title_en": "Best Contraceptives for Infrequent Sex (Once or Twice a Month)",
+    "summary_en": "If you have sex infrequently (for example, when a partner travels or visits occasionally), on-demand barrier methods avoid taking daily hormones unnecessarily.",
+    "do_list_en": [
+      "Use Male or Female Condoms every time—they work immediately, have zero hormonal side effects, and prevent STIs.",
+      "Keep a backup pack of emergency contraceptive pills (Levonorgestrel 1.5 mg) at home in case a condom breaks.",
+      "If you prefer non-hormonal long-term protection without thinking about it during visits, a Copper IUD works immediately upon insertion and lasts up to 10–12 years."
+    ],
+    "avoid_list_en": [
+      "Do not start taking a single daily birth control pill only on the day you have sex—daily pills must be taken every single day to work.",
+      "Do not use emergency contraceptive pills as a regular monthly method, as high hormone doses disrupt your cycle."
+    ],
+    "title_ne": "महिनामा १–२ पटक मात्र सम्पर्क हुने जोडीका लागि उत्तम साधन",
+    "summary_ne": "श्रीमान् बाहिर बस्ने वा महिनामा एकाध पटक मात्र शारीरिक सम्पर्क हुने जोडीले दैनिक हर्मोन चक्की खानुभन्दा तत्काल प्रयोग हुने साधन रोज्नु उत्तम हुन्छ।",
+    "do_list_ne": [
+      "हरेक पटक पुरुष वा महिला कण्डम प्रयोग गर्नुहोस्; यसको कुनै हर्मोनल असर हुँदैन र यौनरोगबाट पनि बचाउँछ।",
+      "कण्डम फुटेमा वा चिप्लिएमा प्रयोग गर्न घरमा आपतकालीन चक्की (Emergency Pill) जगेडा राख्नुहोस्।",
+      "लामो समय ढुक्क हुन चाहनुहुन्छ भने हर्मोनरहित कपर-टी (Copper IUD) राख्न सकिन्छ।"
+    ],
+    "avoid_list_ne": [
+      "सम्पर्क राख्ने दिनमा मात्र नियमित खाने परिवार नियोजनको चक्की नखानुहोस्, यसले काम गर्दैन।",
+      "आपतकालीन चक्कीलाई नियमित परिवार नियोजनको साधनको रूपमा पटक-पटक प्रयोग नगर्नुहोस्।"
+    ],
+    "citation": "WHO Family Planning Global Handbook & Nepal MoHP"
+  },
+  {
+    "id": "contra_freq_002",
+    "category": "Contraception_By_Frequency",
+    "goal": [
+      "avoid_pregnancy"
+    ],
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "sex_frequency": [
+      "regular",
+      "frequent"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "title_en": "Best Contraceptives for Regular or Frequent Sex (Weekly or More)",
+    "summary_en": "For couples having frequent sex, continuous methods remove the stress of interrupting intimacy and provide over 99% effectiveness.",
+    "do_list_en": [
+      "3-Month Injection (Sangini / Depo-Provera): One injection every 3 months (12 weeks), widely available at health posts across Nepal.",
+      "Subdermal Implant (Jadelle / Nexplanon): A tiny rod placed under the arm skin that prevents pregnancy for 3 to 5 years.",
+      "IUD (Copper-T or Hormonal IUD): Placed in the uterus for 5 to 12 years; completely reversible as soon as removed.",
+      "Combined Oral Contraceptive Pills (Nilocon White / Sunaulo Gulaf): Taken at the exact same time every day."
+    ],
+    "avoid_list_en": [
+      "Do not rely on calendar tracking alone if you have frequent sex and strongly wish to avoid pregnancy.",
+      "Do not skip daily pill times by more than 12 hours (or 3 hours for progestin-only mini-pills)."
+    ],
+    "title_ne": "हप्तामा पटक-पटक नियमित सम्पर्क हुने जोडीका लागि उत्तम साधन",
+    "summary_ne": "नियमित शारीरिक सम्पर्क हुने जोडीका लागि दीर्घकालीन वा निरन्तर काम गर्ने साधनहरू ९९% भन्दा बढी प्रभावकारी हुन्छन्।",
+    "do_list_ne": [
+      "३ महिने सुई (संगिनी): प्रत्येक ३ महिनामा (१२ हप्तामा) एक पटक लगाउने सुई, जुन नेपालका सबै स्वास्थ्य चौकीमा पाइन्छ।",
+      "इम्प्लान्ट (नरप्लान्ट/जेडेल): पाखुराको छालामुनि राखिने सानो सिन्का, जसले ३ देखि ५ वर्षसम्म गर्भ रोक्छ।",
+      "आइयुडी (कपर-टी): पाठेघरमा राखिने साधन, जसले ५ देखि १२ वर्षसम्म काम गर्छ र निकालेपछि तुरुन्त गर्भ रहन सक्छ।",
+      "दैनिक खाने चक्की (निलोकन ह्वाइट / सुनौलो गुलाफ): हरेक दिन एउटै समयमा नबिराई खाने चक्की।"
+    ],
+    "avoid_list_ne": [
+      "नियमित सम्पर्क हुने जोडीले गर्भ रोक्न पात्रोको भर मात्र नपर्नुहोस्।",
+      "दैनिक खाने चक्की खाने समय १२ घण्टाभन्दा बढी नछुटाउनुहोस्।"
+    ],
+    "citation": "Nepal Ministry of Health (MoHP) Family Planning Standards & WHO"
+  },
+  {
+    "id": "contra_age_001",
+    "category": "Contraception_By_Age",
+    "goal": [
+      "avoid_pregnancy"
+    ],
+    "age_groups": [
+      "under_20"
+    ],
+    "sex_frequency": [
+      "all"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "title_en": "Contraception Guide for Young Women (Under Age 20)",
+    "summary_en": "All modern reversible contraceptives—including condoms, pills, implants, and IUDs—are medically safe for young women and do not cause permanent infertility.",
+    "do_list_en": [
+      "Use Dual Protection: A condom plus a reliable method (like pills or an implant) protects against both pregnancy and infections.",
+      "Consider an Implant or IUD if remembering a daily pill is difficult with school or work schedules.",
+      "Know that fertility returns quickly after stopping pills, implants, or IUDs."
+    ],
+    "avoid_list_en": [
+      "Do not believe myths that birth control pills or IUDs make young women permanently infertile.",
+      "If using the 3-month injection (Depo-Provera) under age 20, ensure adequate calcium and Vitamin D intake (milk, yogurt, greens) to support growing bone density."
+    ],
+    "title_ne": "२० वर्ष मुनिका युवतीहरूका लागि परिवार नियोजन मार्गदर्शन",
+    "summary_ne": "कण्डम, चक्की, इम्प्लान्ट र आइयुडी लगायतका सबै अस्थायी साधनहरू २० वर्ष मुनिका युवतीहरूका लागि सुरक्षित छन् र यसले भविष्यमा बाँझोपन गराउँदैन।",
+    "do_list_ne": [
+      "दोहोरो सुरक्षा अपनाउनुहोस्: गर्भ र संक्रमण दुवैबाट बच्न कण्डमका साथै चक्की वा इम्प्लान्ट प्रयोग गर्नुहोस्।",
+      "पढाइ वा कामको व्यस्तताले दैनिक चक्की बिर्सिने डर भएमा ३–५ वर्षे इम्प्लान्ट रोज्नुहोस्।",
+      "साधन प्रयोग गर्न छोडेपछि सामान्य प्रजनन क्षमता छिट्टै फर्किन्छ।"
+    ],
+    "avoid_list_ne": [
+      "अस्थायी साधन प्रयोग गर्दा भविष्यमा सन्तान हुँदैन भन्ने भ्रममा नपर्नुहोस्।",
+      "२० वर्ष मुनि ३ महिने सुई लगाउँदा हड्डी बलियो राख्न दूध, दही र हरियो सागसब्जी प्रशस्त खानुहोस्।"
+    ],
+    "citation": "WHO Adolescent Contraception Guidelines & ACOG"
+  },
+  {
+    "id": "contra_age_002",
+    "category": "Contraception_By_Age",
+    "goal": [
+      "avoid_pregnancy"
+    ],
+    "age_groups": [
+      "20_to_34"
+    ],
+    "sex_frequency": [
+      "all"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "title_en": "Contraception & Child Spacing for Ages 20 to 34",
+    "summary_en": "For women in their 20s and early 30s, choosing a method depends on whether you want short-term flexibility or 2–5 years of healthy birth spacing.",
+    "do_list_en": [
+      "Wait at least 18 to 24 months after giving birth before conceiving again to reduce maternal anemia and preterm birth risk.",
+      "If breastfeeding a baby under 6 months old, choose progestin-only methods (Mini-pill, 3-month injection, Implant) or a Copper IUD.",
+      "Combined birth control pills are also helpful if you want lighter, more predictable periods and reduced menstrual cramps."
+    ],
+    "avoid_list_en": [
+      "Avoid estrogen-containing combined pills during the first 6 weeks after childbirth (or first 6 months while exclusively breastfeeding), as estrogen can reduce milk supply and raise clot risk."
+    ],
+    "title_ne": "२० देखि ३४ वर्ष उमेर समूहका लागि परिवार नियोजन र जन्मान्तर",
+    "summary_ne": "यो उमेर समूहमा छिट्टै सन्तान चाहने वा २–५ वर्षको जन्मान्तर राख्ने योजना अनुसार अस्थायी साधन छनोट गर्नुपर्छ।",
+    "do_list_ne": [
+      "एउटा बच्चा जन्मिएपछि आमाको स्वास्थ्य र रक्तअल्पताबाट बच्न कम्तीमा १८ देखि २४ महिनाको जन्मान्तर राख्नुहोस्।",
+      "६ महिना मुनिको बच्चालाई स्तनपान गराइरहनुभएको छ भने मिनी-पिल, ३ महिने सुई, इम्प्लान्ट वा कपर-टी प्रयोग गर्नुहोस्।",
+      "महिनावारी नियमित गर्न र पेट दुख्ने समस्या कम गर्न नियमित खाने चक्की उपयोगी हुन्छ।"
+    ],
+    "avoid_list_ne": [
+      "सुत्केरी भएको ६ हप्तासम्म (र पूर्ण स्तनपान गराउँदा ६ महिनासम्म) इस्ट्रोजेनयुक्त चक्की नखानुहोस्, यसले दूध घटाउन सक्छ।"
+    ],
+    "citation": "WHO Healthy Timing and Spacing of Pregnancy & Nepal MoHP"
+  },
+  {
+    "id": "contra_age_003",
+    "category": "Contraception_By_Age",
+    "goal": [
+      "avoid_pregnancy"
+    ],
+    "age_groups": [
+      "35_plus"
+    ],
+    "sex_frequency": [
+      "all"
+    ],
+    "conditions": [
+      "all",
+      "hypertension",
+      "diabetes"
+    ],
+    "title_en": "Safe Contraception After Age 35 (and With Blood Pressure or Smoking)",
+    "summary_en": "Women over 35 still need contraception until menopause (12 full months without a period), though certain health conditions affect which hormones are safest.",
+    "do_list_en": [
+      "Choose progestin-only methods (Mini-pill, Implant, Hormonal IUD) or a Copper IUD if you have high blood pressure, migraines with aura, or diabetes.",
+      "Consider permanent methods (Female Minilap or Male Vasectomy) if your family is complete and you want zero future pregnancy risk.",
+      "Continue contraception until age 50–51 or until 12 consecutive months with no natural period."
+    ],
+    "avoid_list_en": [
+      "Do NOT use estrogen-containing combined birth control pills if you are over 35 AND smoke, or if you have uncontrolled high blood pressure (increases stroke and blood clot risk)."
+    ],
+    "title_ne": "३५ वर्ष माथिका महिलाहरूका लागि सुरक्षित परिवार नियोजन",
+    "summary_ne": "महिनावारी पूर्ण रूपमा सुक्नु (१२ महिना लगातार रोकिनु) अघिसम्म ३५ वर्ष नाघेका महिलाहरूमा पनि गर्भ रहने सम्भावना रहन्छ।",
+    "do_list_ne": [
+      "उच्च रक्तचाप, माइग्रेन वा मधुमेह छ भने कपर-टी, इम्प्लान्ट वा प्रोजेस्टिन मात्र भएका साधन रोज्नुहोस्।",
+      "सन्तानको रहर पूरा भइसकेको छ भने स्थायी बन्ध्याकरण (मिनिल्याप वा पुरुष भ्यासेक्टोमी) बारे सल्लाह लिनुहोस्।",
+      "लगातार १२ महिना महिनावारी नरोकिएसम्म अस्थायी साधन नछोड्नुहोस्।"
+    ],
+    "avoid_list_ne": [
+      "३५ वर्ष नाघेका र चुरोट/सुर्ती सेवन गर्ने वा उच्च रक्तचाप भएका महिलाले इस्ट्रोजेनयुक्त चक्की नखानुहोस् (यसले रगत जम्ने जोखिम बढाउँछ)।"
+    ],
+    "citation": "WHO Medical Eligibility Criteria for Contraceptive Use & Mayo Clinic"
+  },
+  {
+    "id": "emerg_001",
+    "category": "Emergency_Contraception",
+    "goal": [
+      "avoid_pregnancy"
+    ],
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "sex_frequency": [
+      "all"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "title_en": "What to Do Immediately After Unprotected Sex (Emergency Contraception)",
+    "summary_en": "If you had unprotected sex, missed pills, or a condom broke on a fertile day, emergency contraception prevents pregnancy by delaying ovulation—it does NOT cause an abortion.",
+    "do_list_en": [
+      "Take Levonorgestrel 1.5 mg (commonly available as i-pill / E-con in Nepal pharmacies) as soon as possible—ideally within 24 hours, and up to 72 hours (3 days).",
+      "Alternatively, having a Copper IUD inserted by a trained nurse/doctor within 5 days (120 hours) is over 99% effective.",
+      "Take a pregnancy test if your next period is more than 7 days late."
+    ],
+    "avoid_list_en": [
+      "Do not wait to see if symptoms appear—emergency pills do not work once ovulation and implantation have already occurred.",
+      "Do not take multiple emergency pills at once; extra doses do not increase effectiveness and only worsen nausea."
+    ],
+    "title_ne": "असुरक्षित सम्पर्कपछि तुरुन्त के गर्ने? (आपतकालीन गर्भनिरोधक)",
+    "summary_ne": "उर्वर दिनमा असुरक्षित सम्पर्क भएमा, कण्डम फुटेमा वा चक्की छुटेमा आपतकालीन गर्भनिरोधक प्रयोग गर्नाले अण्डा निष्कासन रोकेर गर्भ रहन दिँदैन।",
+    "do_list_ne": [
+      "सम्पर्क भएको जतिसक्दो छिटो (२४ घण्टाभित्र अति उत्तम, बढीमा ७२ घण्टाभित्र) Levonorgestrel 1.5 mg चक्की (जस्तै: i-pill, E-con) खानुहोस्।",
+      "अर्को भरपर्दो विकल्पको रूपमा सम्पर्क भएको ५ दिन (१२० घण्टा) भित्र स्वास्थ्य संस्थामा गई कपर-टी राख्न सकिन्छ।",
+      "अर्को महिनावारी ७ दिनभन्दा बढी ढिलो भएमा पिसाब जाँच (Pregnancy Test) गर्नुहोस्।"
+    ],
+    "avoid_list_ne": [
+      "ढिलाइ नगर्नुहोस्; अण्डा निष्कासन भई गर्भ बसिसकेपछि आपतकालीन चक्कीले काम गर्दैन।",
+      "एकैपटक धेरै चक्की नखानुहोस्, यसले प्रभावकारिता बढाउँदैन बरु वाकवाकी मात्र बढाउँछ।"
+    ],
+    "citation": "WHO Emergency Contraception Fact Sheet & WebMD"
+  },
+  {
+    "id": "cycle_care_001",
+    "category": "Cycle_Daily_Care",
+    "goal": [
+      "avoid_pregnancy",
+      "get_pregnant"
+    ],
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "sex_frequency": [
+      "all"
+    ],
+    "conditions": [
+      "all",
+      "anemia"
+    ],
+    "title_en": "Menstrual Phase (Days 1–5): What to Do & Avoid",
+    "summary_en": "During bleeding days, prostaglandin hormones cause uterine contractions (cramps) and blood loss lowers iron stores.",
+    "do_list_en": [
+      "Use a warm hot-water bag on your lower abdomen and drink warm jeera (cumin) water or ginger tea to ease cramps.",
+      "Eat iron-rich foods (saag, black lentils, meat, eggs) paired with Vitamin C (lemon/amla) to replace lost iron.",
+      "Change sanitary pads or wash reusable cloth pads every 4 to 6 hours."
+    ],
+    "avoid_list_en": [
+      "Avoid skipping meals or heavy fasting during heavy flow days, which triggers dizziness and weakness.",
+      "Avoid overly salty or heavily caffeinated drinks if you have painful cramps or bloating."
+    ],
+    "title_ne": "महिनावारी भइरहेको समय (दिन १–५): के गर्ने र के नगर्ने?",
+    "summary_ne": "रक्तस्राव भइरहेको समयमा पाठेघर खुम्चिने भएकाले पेट दुख्छ र रगतसँगै शरीरबाट आइरन तत्व बाहिरिन्छ।",
+    "do_list_ne": [
+      "पेट दुखेमा तातो पानीको थैलीले सेक्नुहोस् र तातो ज्वानो वा अदुवा पानी पिउनुहोस्।",
+      "रगत बग्दा खेर गएको आइरन पूर्ति गर्न हरियो साग, कालो दाल, अण्डा र कागती/अमला खानुहोस्।",
+      "प्रत्येक ४ देखि ६ घण्टामा सेनेटरी प्याड वा सफा सुती कपडा फेर्नुहोस्।"
+    ],
+    "avoid_list_ne": [
+      "धेरै रगत बगेको दिनमा भोकै बस्ने वा व्रत बस्ने नगर्नुहोस्, यसले रिंगटा र कमजोरी बढाउँछ।",
+      "धेरै नुनिलो र अत्यधिक चिया-कफी नपिउनुहोस्।"
+    ],
+    "citation": "Mayo Clinic - Menstrual Cramps & Hygiene Management"
+  },
+  {
+    "id": "preg_care_001",
+    "category": "Pregnancy_Care",
+    "goal": [
+      "get_pregnant"
+    ],
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "sex_frequency": [
+      "all"
+    ],
+    "conditions": [
+      "all",
+      "anemia"
+    ],
+    "title_en": "Pregnancy Nutrition: Essential Foods to Eat & Avoid",
+    "summary_en": "A pregnant woman needs extra iron, calcium, protein, and folic acid—not 'eating for two' in junk calories, but eating nutrient-dense meals.",
+    "do_list_en": [
+      "Take daily Iron + Folic Acid tablets (180 tablets starting from the 4th month) and Calcium tablets as provided by Nepal health posts.",
+      "Eat daily servings of dal-bhat with dark green vegetables (saag), seasonal fruits, yogurt (dahi), nuts, and eggs or meat.",
+      "Drink 8 to 10 glasses of clean, boiled, or filtered water daily."
+    ],
+    "avoid_list_en": [
+      "Strictly avoid unripe/semi-ripe papaya (contains latex that triggers contractions), raw/undercooked meat or eggs, and unpasteurized milk.",
+      "Avoid alcohol, smoking, and high-mercury fish."
+    ],
+    "title_ne": "गर्भावस्थाको पोषण: के खाने र के नखाने?",
+    "summary_ne": "गर्भवती महिलालाई दोब्बर भातभन्दा पनि आइरन, क्याल्सियम, प्रोटिन र भिटामिनयुक्त सन्तुलित आहारको आवश्यकता पर्छ।",
+    "do_list_ne": [
+      "गर्भ रहेको चौथो महिनादेखि स्वास्थ्य संस्थाबाट दिइने आइरन-फोलिक एसिड र क्याल्सियम चक्की नियमित खानुहोस्।",
+      "दैनिक दाल-भातसँगै हरियो सागसब्जी, दही-दूध, मौसम अनुसारका फलफूल, गेडागुडी र अण्डा/मासु खानुहोस्।",
+      "दिनमा ८ देखि १० गिलास उमालेको वा सफा पानी पिउनुहोस्।"
+    ],
+    "avoid_list_ne": [
+      "काँचो वा अर्ध-पाकेको मेवा (यसको चोपले पाठेघर खुम्च्याउन सक्छ), काँचो अण्डा/मासु र नउमालेको दूध नखानुहोस्।",
+      "मदिरा, चुरोट र सुर्तीजन्य पदार्थ पूर्ण रूपमा त्याग्नुहोस्।"
+    ],
+    "citation": "WHO Antenatal Care Guidelines & Nepal MoHP Safe Motherhood Protocol"
+  },
+  {
+    "id": "preg_care_002",
+    "category": "Pregnancy_Care",
+    "goal": [
+      "get_pregnant"
+    ],
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "sex_frequency": [
+      "all"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "title_en": "Safe Exercise & Daily Activity During Pregnancy",
+    "summary_en": "Staying active for 30 minutes a day reduces back pain, constipation, gestational diabetes, and prepares muscles for easier delivery.",
+    "do_list_en": [
+      "Walk 20 to 30 minutes daily on flat, safe paths (if you already walk long distances for chores, take frequent rest breaks).",
+      "Practice gentle pelvic floor (Kegel) exercises and prenatal stretching.",
+      "Sleep on your left side from the second trimester onward to improve blood flow to the baby."
+    ],
+    "avoid_list_en": [
+      "Avoid carrying heavy water jars (gagri), firewood, or heavy loads up steep hills.",
+      "Avoid lying flat on your back for long periods after 20 weeks, and stop exercise immediately if you feel dizzy, breathless, or have vaginal bleeding."
+    ],
+    "title_ne": "गर्भावस्थामा सुरक्षित व्यायाम र दैनिक कामकाज",
+    "summary_ne": "दैनिक ३० मिनेट हल्का हिँडडुल गर्नाले ढाड दुख्ने, कब्जियत हुने र मधुमेहको जोखिम कम हुन्छ र सुत्केरी हुन सहज बनाउँछ।",
+    "do_list_ne": [
+      "सम्मो बाटोमा दैनिक २० देखि ३० मिनेट बिस्तारै हिँड्नुहोस् (घरायसी कामले धेरै हिँड्नुपरे बीच-बीचमा आराम गर्नुहोस्)।",
+      "हल्का स्ट्रेचिङ र पेल्भिक फ्लोर (Kegel) व्यायाम गर्नुहोस्।",
+      "चौथो महिनापछि बच्चामा रक्तसञ्चार राम्रो बनाउन देब्रे कोल्टे परेर सुत्नुहोस्।"
+    ],
+    "avoid_list_ne": [
+      "उकालो-ओरालोमा पानीको गाग्री, दाउरा वा भारी बोक्ने काम नगर्नुहोस्।",
+      "पाँच महिनापछि लामो समय उत्तानो परेर नसुत्नुहोस्; रिंगटा लागे वा रक्तस्राव भए तुरुन्त आराम गर्नुहोस्।"
+    ],
+    "citation": "ACOG Physical Activity and Exercise During Pregnancy & WebMD"
+  },
+  {
+    "id": "red_flags_001",
+    "category": "Red_Flags",
+    "goal": [
+      "avoid_pregnancy",
+      "get_pregnant"
+    ],
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "sex_frequency": [
+      "all"
+    ],
+    "conditions": [
+      "all",
+      "hypertension",
+      "anemia"
+    ],
+    "title_en": "Urgent Medical Warning Signs (Period & Pregnancy)",
+    "summary_en": "Certain symptoms require immediate hospital evaluation and should never be waited out at home.",
+    "do_list_en": [
+      "Go to the nearest health facility immediately if you soak through 1 or more pads every hour for 2 consecutive hours.",
+      "Seek urgent care if your cycle is shorter than 21 days, longer than 35 days, or you miss 3 periods in a row (and pregnancy test is negative).",
+      "In pregnancy, go to a hospital immediately for any vaginal bleeding, severe headache with blurred vision, sudden swelling of face/hands, high fever, or reduced baby movement."
+    ],
+    "avoid_list_en": [
+      "Do not take unprescribed painkillers or herbal mixtures to stop heavy bleeding or severe one-sided abdominal pain (which can signal an ectopic pregnancy)."
+    ],
+    "title_ne": "तुरुन्त अस्पताल जानुपर्ने खतराका लक्षणहरू (महिनावारी र गर्भावस्था)",
+    "summary_ne": "तल दिइएका लक्षणहरू देखिएमा घरमा कुरेर नबसी तुरुन्त नजिकको स्वास्थ्य संस्था वा अस्पताल जानुपर्छ।",
+    "do_list_ne": [
+      "लगातार २ घण्टासम्म प्रत्येक घण्टा १ वा सोभन्दा बढी प्याड भिज्ने गरी अत्यधिक रगत बगेमा तुरुन्त अस्पताल जानुहोस्।",
+      "महिनावारी २१ दिनभन्दा छिटो भएमा, ३५ दिनभन्दा ढिलो भएमा वा गर्भ नरही लगातार ३ महिना रोकिएमा जाँच गराउनुहोस्।",
+      "गर्भावस्थामा योनीबाट रगत बगेमा, आँखा धमिलो भई टाउको दुखेमा, हातमुख सुन्निएमा वा बच्चा चल्न कम भएमा तुरुन्त अस्पताल जानुहोस्।"
+    ],
+    "avoid_list_ne": [
+      "अत्यधिक रक्तस्राव वा पेटको एक भागमा तीव्र दुखाइ हुँदा आफुखुसी औषधि वा जडीबुटी नखानुहोस्।"
+    ],
+    "citation": "WHO Maternal Danger Signs & Mayo Clinic Abnormal Uterine Bleeding"
+  }
+]

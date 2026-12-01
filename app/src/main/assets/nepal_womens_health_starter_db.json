@@ -1,0 +1,589 @@
+[
+  {
+    "id": "nutr_001",
+    "category": "Nutrition",
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "all",
+      "anemia"
+    ],
+    "trimester": [
+      "none",
+      "trimester_1",
+      "trimester_2",
+      "trimester_3"
+    ],
+    "title_en": "Iron-Rich Foods and Preventing Maternal Anemia",
+    "summary_en": "Iron supports red blood cell production and prevents maternal fatigue and low birth weight. Pair plant-based iron with vitamin C sources like lemon or tomato to boost absorption.",
+    "do_list_en": [
+      "Eat dark leafy greens (saag), lentils (dal), beans, and pumpkin seeds daily",
+      "Squeeze fresh lemon (kagati) over meals to enhance iron absorption",
+      "Take prescribed Iron-Folic Acid (IFA) tablets as directed by Nepal MoHP protocols"
+    ],
+    "avoid_list_en": [
+      "Drinking tea or coffee within 1 hour of meals (tannins block iron absorption)",
+      "Taking iron supplements at the exact same time as calcium tablets"
+    ],
+    "title_ne": "आइरनयुक्त खानेकुरा र रक्तअल्पता (एनिमिया) रोकथाम",
+    "summary_ne": "आइरनले शरीरमा रगत बढाउन मद्दत गर्छ र गर्भवती महिलामा थकान तथा कम तौलको बच्चा जन्मने जोखिम घटाउँछ। आइरन सोस्न मद्दत गर्न कागती वा गोलभेडा जस्ता भिटामिन 'सी' युक्त खाना सँगै खानुहोस्।",
+    "citation": "WHO Antenatal Care Guidelines & Nepal Ministry of Health and Population (MoHP)"
+  },
+  {
+    "id": "nutr_002",
+    "category": "Nutrition",
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "trimester": [
+      "none",
+      "trimester_1"
+    ],
+    "title_en": "Folic Acid Before Conception and in Early Pregnancy",
+    "summary_en": "Folic acid is critical during the first 28 days of pregnancy to prevent neural tube defects in the developing baby's brain and spine.",
+    "do_list_en": [
+      "Take 400 mcg of folic acid daily when trying to conceive and throughout the first trimester",
+      "Include folate-rich foods such as spinach, broccoli, chickpeas (chana), and oranges"
+    ],
+    "avoid_list_en": [
+      "Waiting until the second trimester to start folic acid supplementation",
+      "Overcooking leafy greens, which destroys natural folate"
+    ],
+    "title_ne": "गर्भधारण अघि र सुरुवाती महिनामा फोलिक एसिडको महत्त्व",
+    "summary_ne": "गर्भावस्थाको सुरुवाती दिनमा बच्चाको मस्तिष्क र मेरुदण्डको सही विकासका लागि फोलिक एसिड अत्यन्त आवश्यक हुन्छ।",
+    "citation": "ACOG Nutrition During Pregnancy Guidelines & Mayo Clinic"
+  },
+  {
+    "id": "nutr_003",
+    "category": "Nutrition",
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "trimester": [
+      "trimester_1",
+      "trimester_2",
+      "trimester_3"
+    ],
+    "title_en": "Foods to Avoid During Pregnancy (Papaya, Raw Foods, Mercury)",
+    "summary_en": "Certain foods carry bacterial risks like Listeria or compounds that can trigger uterine contractions during pregnancy.",
+    "do_list_en": [
+      "Eat thoroughly cooked meats, eggs, and pasteurized dairy products",
+      "Wash raw fruits and vegetables thoroughly in clean, safe water"
+    ],
+    "avoid_list_en": [
+      "Unripe or semi-ripe papaya (contains latex that may trigger uterine contractions)",
+      "Unpasteurized milk, raw or undercooked meat/eggs, and high-mercury fish",
+      "Alcohol and tobacco products in any amount"
+    ],
+    "title_ne": "गर्भावस्थामा बार्नुपर्ने खानेकुराहरू (काँचो मेवा, काँचो मासु आदि)",
+    "summary_ne": "गर्भावस्थामा केही खानेकुराहरूले संक्रमण गराउन वा पाठेघर खुम्च्याउन सक्ने भएकाले सावधानी अपनाउनुपर्छ।",
+    "citation": "WHO Food Safety in Pregnancy & Mayo Clinic"
+  },
+  {
+    "id": "nutr_004",
+    "category": "Nutrition",
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "all",
+      "hypertension"
+    ],
+    "trimester": [
+      "trimester_1",
+      "trimester_2",
+      "trimester_3"
+    ],
+    "title_en": "Safe Caffeine Limits and Hydration",
+    "summary_en": "High caffeine intake can restrict blood flow to the placenta and increase miscarriage or low birth weight risks.",
+    "do_list_en": [
+      "Drink 8 to 10 glasses of boiled or filtered water daily",
+      "Keep total caffeine below 200 mg per day (about one small cup of coffee or two mild cups of tea)"
+    ],
+    "avoid_list_en": [
+      "Energy drinks, excessive milk tea (chiya), and multiple cups of strong coffee",
+      "Sugary sodas that spike blood sugar without nutritional value"
+    ],
+    "title_ne": "चिया/कफी (क्याफिन) को सुरक्षित मात्रा र पानीको सेवन",
+    "summary_ne": "धेरै मात्रामा चिया वा कफी पिउँदा गर्भको बच्चामा रक्तसञ्चार कम हुन सक्छ। दिनभर प्रशस्त सफा पानी पिउनुहोस्।",
+    "citation": "ACOG Moderate Caffeine Consumption During Pregnancy"
+  },
+  {
+    "id": "nutr_005",
+    "category": "Nutrition",
+    "age_groups": [
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "diabetes"
+    ],
+    "trimester": [
+      "trimester_1",
+      "trimester_2",
+      "trimester_3"
+    ],
+    "title_en": "Managing Blood Sugar in Gestational Diabetes",
+    "summary_en": "Balanced, frequent meals help prevent sharp blood sugar spikes while keeping both mother and baby nourished.",
+    "do_list_en": [
+      "Choose whole grains like brown rice, buckwheat (phapar), millet (kodo), and whole wheat roti",
+      "Pair carbohydrates with protein such as lentils, paneer, eggs, or tofu",
+      "Eat 3 small meals and 2–3 healthy snacks at consistent times"
+    ],
+    "avoid_list_en": [
+      "Large portions of white rice eaten alone without protein or fiber",
+      "Sweets, packaged fruit juices, and refined bakery items"
+    ],
+    "title_ne": "गर्भावस्थाको मधुमेह (सुगर) नियन्त्रण गर्ने खानपान",
+    "summary_ne": "गर्भावस्थामा रगतमा चिनीको मात्रा सन्तुलित राख्न थोरै–थोरै मात्रामा पोषिलो खाना पटक–पटक खानुपर्छ।",
+    "citation": "Mayo Clinic Gestational Diabetes Diet & ACOG"
+  },
+  {
+    "id": "nutr_006",
+    "category": "Nutrition",
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "all",
+      "hypertension"
+    ],
+    "trimester": [
+      "trimester_2",
+      "trimester_3"
+    ],
+    "title_en": "Calcium and Vitamin D for Bone Health and Blood Pressure",
+    "summary_en": "Adequate calcium supports fetal bone development and helps lower the risk of preeclampsia (pregnancy-induced high blood pressure).",
+    "do_list_en": [
+      "Consume yogurt (dahi), milk, paneer, sesame seeds (til), and small whole fish",
+      "Get 15–20 minutes of safe morning sunlight for natural Vitamin D"
+    ],
+    "avoid_list_en": [
+      "Taking calcium supplements at the same time as iron pills (space them by at least 2 hours)"
+    ],
+    "title_ne": "हड्डीको विकास र रक्तचाप नियन्त्रणका लागि क्याल्सियम र भिटामिन डी",
+    "summary_ne": "क्याल्सियमले बच्चाको हड्डी बलियो बनाउनुका साथै गर्भावस्थामा उच्च रक्तचाप (प्री-एक्लाम्पसिया) हुने जोखिम घटाउँछ।",
+    "citation": "WHO Calcium Supplementation in Pregnant Women"
+  },
+  {
+    "id": "exer_001",
+    "category": "Exercise",
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "trimester": [
+      "trimester_1",
+      "trimester_2",
+      "trimester_3"
+    ],
+    "title_en": "Daily Walking Guidelines During Pregnancy",
+    "summary_en": "Brisk walking is one of the safest, most effective exercises during an uncomplicated pregnancy, improving circulation and stamina.",
+    "do_list_en": [
+      "Aim for 20 to 30 minutes of comfortable walking on flat or gently sloped paths",
+      "Wear supportive, non-slip footwear—especially important on uneven or wet trails",
+      "Use the 'talk test': you should be able to hold a conversation comfortably while walking"
+    ],
+    "avoid_list_en": [
+      "Walking to the point of exhaustion, dizziness, or shortness of breath",
+      "Steep, slippery uphill climbs in late pregnancy when balance shifts"
+    ],
+    "title_ne": "गर्भावस्थामा दैनिक हिँडडुल (वाकिङ) सम्बन्धी सल्लाह",
+    "summary_ne": "सामान्य गर्भावस्थामा नियमित हिँडडुल गर्नु आमा र बच्चा दुवैका लागि सुरक्षित र लाभदायक व्यायाम हो।",
+    "citation": "ACOG Physical Activity and Exercise During Pregnancy"
+  },
+  {
+    "id": "exer_002",
+    "category": "Exercise",
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "trimester": [
+      "trimester_2",
+      "trimester_3"
+    ],
+    "title_en": "Exercises and Movements to Avoid After the First Trimester",
+    "summary_en": "As the uterus grows, lying flat on your back or doing high-impact movements can compress major blood vessels or strain joints.",
+    "do_list_en": [
+      "Sleep and exercise tilted slightly on your left side using a pillow for support",
+      "Practice gentle prenatal yoga, stretching, and pelvic floor (Kegel) exercises"
+    ],
+    "avoid_list_en": [
+      "Exercises performed flat on your back after week 16–20",
+      "Lifting heavy loads (such as heavy water vessels or firewood) and straining the abdomen",
+      "Activities with high fall risk or abdominal impact"
+    ],
+    "title_ne": "दोस्रो र तेस्रो त्रैमासिकमा गर्न नहुने व्यायाम र कामहरू",
+    "summary_ne": "पेट बढ्दै जाँदा उत्तानो परेर सुत्ने वा भारी उचाल्ने कामले रक्तसञ्चारमा असर पार्न सक्छ।",
+    "citation": "Mayo Clinic Pregnancy Exercise Guidelines & ACOG"
+  },
+  {
+    "id": "exer_003",
+    "category": "Exercise",
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "trimester": [
+      "none",
+      "trimester_1",
+      "trimester_2",
+      "trimester_3"
+    ],
+    "title_en": "Pelvic Floor (Kegel) Exercises for Labor and Recovery",
+    "summary_en": "Strengthening the pelvic floor muscles supports the bladder and uterus, reduces urine leakage, and aids postpartum recovery.",
+    "do_list_en": [
+      "Tighten the muscles used to stop urine flow, hold for 5 seconds, and relax for 5 seconds",
+      "Repeat 10 times, three times a day while sitting or lying down"
+    ],
+    "avoid_list_en": [
+      "Holding your breath or tightening your stomach and thigh muscles during Kegels",
+      "Practicing Kegels while actively urinating (only do this once to identify the muscle)"
+    ],
+    "title_ne": "सुत्केरी सहज बनाउन र पाठेघर बलियो राख्न केगेल (Kegel) व्यायाम",
+    "summary_ne": "पेल्भिक फ्लोर मांसपेशीको व्यायामले पिसाब चुहिने समस्या रोक्छ र सुत्केरी पछि छिटो तंग्रिन मद्दत गर्छ।",
+    "citation": "Mayo Clinic Kegel Exercises Guide & WebMD"
+  },
+  {
+    "id": "preg_001",
+    "category": "Pregnancy_Care",
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "trimester": [
+      "trimester_1"
+    ],
+    "title_en": "Managing Morning Sickness and Nausea Safely",
+    "summary_en": "Nausea and vomiting are common in the first trimester due to rising pregnancy hormones and usually improve by weeks 14–16.",
+    "do_list_en": [
+      "Eat dry crackers, toast, or roasted beaten rice (chiura) before getting out of bed",
+      "Eat small, bland meals every 2–3 hours so your stomach is never completely empty",
+      "Sip ginger tea or lemon water slowly throughout the day"
+    ],
+    "avoid_list_en": [
+      "Spicy, greasy, or strongly scented foods that trigger nausea",
+      "Lying down immediately after eating"
+    ],
+    "title_ne": "गर्भावस्थाको सुरुवाती वाकवाकी (Morning Sickness) कम गर्ने उपाय",
+    "summary_ne": "हर्मोनको परिवर्तनले गर्दा पहिलो तीन महिनामा वाकवाकी लाग्नु सामान्य हो। थोरै–थोरै सुख्खा खानेकुरा खाँदा राहत मिल्छ।",
+    "citation": "ACOG Morning Sickness Practice Bulletin & Mayo Clinic"
+  },
+  {
+    "id": "preg_002",
+    "category": "Pregnancy_Care",
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "trimester": [
+      "trimester_1",
+      "trimester_2",
+      "trimester_3"
+    ],
+    "title_en": "Recommended Antenatal Checkup (ANC) Schedule in Nepal",
+    "summary_en": "Regular antenatal visits detect complications early, monitor fetal growth, and provide essential tetanus-diphtheria (Td) vaccines.",
+    "do_list_en": [
+      "Complete at least 4 to 8 scheduled ANC visits (at months 4, 6, 8, and 9 per Nepal MoHP protocol)",
+      "Receive the Tetanus-Diphtheria (Td) immunization and deworming tablet after the first trimester",
+      "Plan ahead for delivery at a certified birthing center or hospital"
+    ],
+    "avoid_list_en": [
+      "Skipping checkups when you feel healthy—conditions like high blood pressure have no early symptoms"
+    ],
+    "title_ne": "गर्भवती जाँच (ANC) तालिका र खोपको महत्त्व",
+    "summary_ne": "नियमित गर्भ जाँचले आमा र बच्चाको स्वास्थ्य अवस्था थाहा पाउन र जटिलता समयमै रोक्न मद्दत गर्छ।",
+    "citation": "Nepal Ministry of Health and Population (MoHP) Safe Motherhood Protocol & WHO"
+  },
+  {
+    "id": "preg_003",
+    "category": "Pregnancy_Care",
+    "age_groups": [
+      "35_plus"
+    ],
+    "conditions": [
+      "all",
+      "hypertension",
+      "diabetes"
+    ],
+    "trimester": [
+      "trimester_1",
+      "trimester_2",
+      "trimester_3"
+    ],
+    "title_en": "Pregnancy Care Over Age 35",
+    "summary_en": "Most women over 35 have healthy pregnancies, though closer monitoring is recommended for blood pressure, blood sugar, and chromosomal screening.",
+    "do_list_en": [
+      "Schedule an early first-trimester ultrasound and discuss screening options with your doctor",
+      "Monitor blood pressure regularly during all prenatal visits"
+    ],
+    "avoid_list_en": [
+      "Delaying your first prenatal visit once a pregnancy test is positive"
+    ],
+    "title_ne": "३५ वर्ष उमेरपछिको गर्भावस्थामा विशेष हेरचाह",
+    "summary_ne": "३५ वर्षपछि पनि स्वस्थ बच्चा जन्माउन सकिन्छ, तर रक्तचाप र मधुमेहको नियमित जाँच अझ महत्त्वपूर्ण हुन्छ।",
+    "citation": "ACOG Pregnancy at Age 35 or Older & Mayo Clinic"
+  },
+  {
+    "id": "preg_004",
+    "category": "Pregnancy_Care",
+    "age_groups": [
+      "under_20"
+    ],
+    "conditions": [
+      "all",
+      "anemia"
+    ],
+    "trimester": [
+      "trimester_1",
+      "trimester_2",
+      "trimester_3"
+    ],
+    "title_en": "Nutritional and Medical Support for Young Mothers (Under 20)",
+    "summary_en": "Adolescent bodies are still growing, requiring extra calories, iron, and calcium to protect both maternal and fetal health.",
+    "do_list_en": [
+      "Attend every scheduled antenatal checkup and take prescribed iron and calcium daily",
+      "Eat extra nutrient-dense meals including lentils, eggs, milk, and green vegetables"
+    ],
+    "avoid_list_en": [
+      "Skipping meals or doing heavy physical labor during pregnancy"
+    ],
+    "title_ne": "२० वर्षमुनिका गर्भवती आमाहरूका लागि विशेष पोषण र हेरचाह",
+    "summary_ne": "कम उमेरमा गर्भवती हुँदा आमाको शरीर आफैं विकास भइरहेकाले थप पोषण, आइरन र नियमित स्वास्थ्य जाँच आवश्यक पर्छ।",
+    "citation": "WHO Adolescent Pregnancy Guidelines"
+  },
+  {
+    "id": "bc_001",
+    "category": "Birth_Control",
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "trimester": [
+      "none"
+    ],
+    "title_en": "What to Do If You Miss a Daily Birth Control Pill",
+    "summary_en": "Missing combined oral contraceptive pills lowers protection against pregnancy. Immediate action depends on how many pills were missed.",
+    "do_list_en": [
+      "If 1 active pill is missed: take it as soon as you remember and take the next pill at your usual time",
+      "If 2 or more active pills are missed: take the most recent missed pill right away, discard earlier missed pills, and use condoms for the next 7 days"
+    ],
+    "avoid_list_en": [
+      "Stopping the entire pill pack mid-cycle without using backup contraception"
+    ],
+    "title_ne": "दैनिक खाने गर्भनिरोधक चक्की छुटेमा के गर्ने?",
+    "summary_ne": "गर्भनिरोधक चक्की खान छुटेमा गर्भ रहने जोखिम बढ्छ। कतिवटा चक्की छुटेको हो त्यसअनुसार तुरुन्त कदम चाल्नुपर्छ।",
+    "citation": "WHO Selected Practice Recommendations for Contraceptive Use & Mayo Clinic"
+  },
+  {
+    "id": "bc_002",
+    "category": "Birth_Control",
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "trimester": [
+      "none"
+    ],
+    "title_en": "3-Month Injection (Depo-Provera / Sangini) Schedule and Side Effects",
+    "summary_en": "The progestin injection prevents ovulation for 12 to 13 weeks. Irregular spotting or absence of periods is common and medically safe while using it.",
+    "do_list_en": [
+      "Get your next injection every 12 weeks (up to 2 weeks late is still effective per WHO guidelines)",
+      "Expect irregular spotting initially, which often stops completely after 6–12 months"
+    ],
+    "avoid_list_en": [
+      "Worrying that missed periods on the injection mean blood is 'trapped'—the uterine lining simply stays thin",
+      "Having unprotected sex without backup protection if you are more than 2 weeks late for your shot"
+    ],
+    "title_ne": "तीन महिने सुई (संगिनी) को समय तालिका र सामान्य असरहरू",
+    "summary_ne": "तीन महिने सुईले १२ हप्तासम्म गर्भ रहन दिँदैन। यो सुई लगाउँदा महिनावारी अनियमित हुनु वा रोकिनु सामान्य र सुरक्षित हो।",
+    "citation": "WHO Family Planning Global Handbook & Nepal MoHP"
+  },
+  {
+    "id": "bc_003",
+    "category": "Birth_Control",
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "trimester": [
+      "none"
+    ],
+    "title_en": "Emergency Contraceptive Pill (ECP) After Unprotected Sex",
+    "summary_en": "Emergency contraceptive pills (levonorgestrel) delay ovulation and prevent pregnancy if taken quickly after unprotected sex or condom breakage.",
+    "do_list_en": [
+      "Take the emergency pill as soon as possible—ideally within 72 hours (3 days), and up to 120 hours (5 days)",
+      "Use condoms for the rest of your current cycle after taking an emergency pill"
+    ],
+    "avoid_list_en": [
+      "Using emergency pills as a regular monthly birth control method (they are less effective than regular methods and cause cycle irregularity)",
+      "Expecting emergency pills to work if you are already pregnant"
+    ],
+    "title_ne": "असुरक्षित सम्पर्कपछि आकस्मिक गर्भनिरोधक चक्की (ECP) को प्रयोग",
+    "summary_ne": "असुरक्षित यौन सम्पर्क भएको ७२ घण्टाभित्र आकस्मिक चक्की खाएमा गर्भ रहने सम्भावना निकै कम हुन्छ।",
+    "citation": "WHO Emergency Contraception Fact Sheet & WebMD"
+  },
+  {
+    "id": "bc_004",
+    "category": "Birth_Control",
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "all",
+      "pcos"
+    ],
+    "trimester": [
+      "none"
+    ],
+    "title_en": "Understanding Your Fertile Window and Ovulation",
+    "summary_en": "An egg survives 12–24 hours after ovulation, while sperm can live up to 5 days inside the reproductive tract, creating a 6-day fertile window.",
+    "do_list_en": [
+      "If trying to conceive: have intercourse every 1–2 days during the 5 days before and the day of ovulation",
+      "If avoiding pregnancy: use reliable protection (condoms, pills, IUD, or injection), as stress or illness can shift ovulation unexpectedly"
+    ],
+    "avoid_list_en": [
+      "Relying solely on calendar 'safe days' if your cycles vary by more than a few days each month"
+    ],
+    "title_ne": "डिम्ब निष्कासन (Ovulation) र गर्भ रहने उच्च समयको जानकारी",
+    "summary_ne": "महिनावारी चक्रको बीचमा डिम्ब निस्कने बेला र त्यसअघिका ५ दिन गर्भ रहने सम्भावना सबैभन्दा बढी हुन्छ।",
+    "citation": "ACOG Fertility Awareness-Based Methods & Mayo Clinic"
+  },
+  {
+    "id": "red_001",
+    "category": "Red_Flags",
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "all"
+    ],
+    "trimester": [
+      "trimester_1",
+      "trimester_2",
+      "trimester_3"
+    ],
+    "title_en": "Pregnancy Danger Signs Requiring Immediate Hospital Care",
+    "summary_en": "Certain symptoms during pregnancy signal serious complications such as preeclampsia, placental issues, or preterm labor and require urgent medical care.",
+    "do_list_en": [
+      "Go to the nearest hospital or health post immediately if you experience vaginal bleeding, severe headache, blurred vision, or swelling of the face and hands",
+      "Seek urgent care for high fever, severe abdominal pain, fluid leaking from the vagina, or reduced baby movements after month 6"
+    ],
+    "avoid_list_en": [
+      "Waiting until your next scheduled appointment or taking unprescribed painkillers to mask severe symptoms"
+    ],
+    "title_ne": "गर्भावस्थाका खतराका लक्षणहरू (तुरुन्त अस्पताल जानुपर्ने अवस्था)",
+    "summary_ne": "योनीबाट रगत बग्नु, टाउको बेस्सरी दुख्नु, आँखा धमिलो देखिनु वा अनुहार र हात सुन्निनु खतराका लक्षण हुन्।",
+    "citation": "WHO Maternal Danger Signs & Nepal MoHP Safe Motherhood"
+  },
+  {
+    "id": "red_002",
+    "category": "Red_Flags",
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "all",
+      "pcos",
+      "thyroid"
+    ],
+    "trimester": [
+      "none"
+    ],
+    "title_en": "When Irregular or Heavy Periods Need a Doctor's Evaluation",
+    "summary_en": "Occasional cycle shifts can happen from stress or travel, but persistent abnormal bleeding or missed periods may indicate PCOS, thyroid disorders, or anemia.",
+    "do_list_en": [
+      "Consult a gynecologist if your cycle is consistently shorter than 21 days or longer than 35 days",
+      "Seek care if bleeding lasts more than 8 days, soaks through a pad/cloth every 1–2 hours, or if you miss 3 periods in a row (and are not pregnant)"
+    ],
+    "avoid_list_en": [
+      "Ignoring extreme fatigue, dizziness, or pale inner eyelids caused by heavy menstrual blood loss"
+    ],
+    "title_ne": "अनियमित वा अत्यधिक रक्तस्राव हुँदा कहिले डाक्टरलाई देखाउने?",
+    "summary_ne": "महिनावारी २१ दिनभन्दा छिटो वा ३५ दिनभन्दा ढिलो भएमा, वा ८ दिनभन्दा बढी रगत बगेमा स्वास्थ्य जाँच गराउनुपर्छ।",
+    "citation": "ACOG Abnormal Uterine Bleeding & Mayo Clinic"
+  },
+  {
+    "id": "red_003",
+    "category": "Red_Flags",
+    "age_groups": [
+      "under_20",
+      "20_to_34",
+      "35_plus"
+    ],
+    "conditions": [
+      "pcos"
+    ],
+    "trimester": [
+      "none"
+    ],
+    "title_en": "Managing PCOS (Polycystic Ovary Syndrome) Lifestyle & Cycles",
+    "summary_en": "PCOS causes hormonal imbalances that delay ovulation and cause irregular periods, but balanced nutrition and regular movement improve cycle regularity.",
+    "do_list_en": [
+      "Focus on high-fiber foods (lentils, vegetables, whole grains) and regular brisk walking (30 minutes daily)",
+      "Track your cycle dates consistently to share accurate patterns with your doctor"
+    ],
+    "avoid_list_en": [
+      "Assuming you cannot get pregnant with PCOS—ovulation still occurs unpredictably, so use protection if avoiding pregnancy"
+    ],
+    "title_ne": "पीसीओएस (PCOS) र अनियमित महिनावारी व्यवस्थापन",
+    "summary_ne": "पीसीओएसमा हर्मोन असन्तुलनले महिनावारी ढिलो हुन सक्छ। नियमित व्यायाम र सन्तुलित खानपानले यसलाई नियन्त्रण गर्न मद्दत गर्छ।",
+    "citation": "Mayo Clinic PCOS Diagnosis & Treatment & WebMD"
+  }
+]
